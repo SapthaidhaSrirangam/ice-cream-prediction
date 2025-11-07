@@ -1,0 +1,5 @@
+streamlit
+requests
+flask
+flask-cors
+pandas
